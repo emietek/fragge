@@ -1,4 +1,4 @@
-# ZaimApiSample
+# ShogiSikou
 ZaimのAPIを使ってみる
 
 ## バージョン
@@ -9,7 +9,7 @@ ZaimのAPIを使ってみる
 Carthageを使います
 
 ```
-cd ./ZaimApiSample
+cd ./ShogiSikou
 carthage bootstrap
 ```
 
