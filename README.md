@@ -1,4 +1,4 @@
-# UmaUmaCruise
+# looker-test
 ZaimのAPIを使ってみる
 
 ## バージョン
