@@ -1,4 +1,4 @@
-# CameraCalibration-Example
+# UmaUmaCruise
 ZaimのAPIを使ってみる
 
 ## バージョン
