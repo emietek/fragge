@@ -1,4 +1,4 @@
-# ShogiSikou
+# CameraCalibration-Example
 ZaimのAPIを使ってみる
 
 ## バージョン
